@@ -96,33 +96,45 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Adlumininc Agentic Access](https://apis.io/agentic-access/adlumininc/adlumininc-agentic-access/)
+- [Adlumin Agentic Access](https://apis.io/agentic-access/adlumininc/adlumininc-agentic-access/)
 
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Adlumininc Api Overlay](https://apis.io/overlays/adlumininc/adlumininc-api-overlay/)
+- [Adlumin Api Overlay](https://apis.io/overlays/adlumininc/adlumininc-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Adlumin API Rules](https://apis.io/rules/adlumininc/adlumininc-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Adlumininc Authentication](https://apis.io/security/adlumininc/adlumininc-authentication/)
-- [Adlumininc Domain Security](https://apis.io/security/adlumininc/adlumininc-domain-security/)
-- [Adlumininc Vulnerability Disclosure](https://apis.io/security/adlumininc/adlumininc-vulnerability-disclosure/)
+- [Adlumin Authentication](https://apis.io/security/adlumininc/adlumininc-authentication/)
+- [Adlumin Domain Security](https://apis.io/security/adlumininc/adlumininc-domain-security/)
+- [Adlumin Vulnerability Disclosure](https://apis.io/security/adlumininc/adlumininc-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Adlumininc Plans Pricing](https://apis.io/plans/adlumininc/adlumininc-plans-pricing/)
+- [Adlumin Plans Pricing](https://apis.io/plans/adlumininc/adlumininc-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Adlumininc Rate Limits](https://apis.io/rate-limits/adlumininc/adlumininc-rate-limits/)
+- [Adlumin Rate Limits](https://apis.io/rate-limits/adlumininc/adlumininc-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Adlumin Finops](https://apis.io/finops/adlumininc/adlumininc-finops/)
 
 ## Where to find this API
 
@@ -145,18 +157,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.2** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
 | Contract quality | 53.3 |
-| Contract governance | 18.2 |
-| Operational transparency | 44.7 |
-| Developer ergonomics | 20.8 |
-| Access clarity | 43.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 49.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 35.0** — agent-ready
+**Agent readiness 39.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -166,7 +178,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | derived (partial credit) |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -181,6 +193,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
